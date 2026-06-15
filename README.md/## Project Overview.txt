@@ -1,0 +1,17 @@
+ ## Project Overview 
+This project demonstrates the setup and configuration of Active Directory Domain Services (AD DS) on Windows Server.
+
+ ## Features
+ - User Creation and Management
+ - Group Creation and Management
+ - Password Policy Configuration 
+ - Account Lockout policy
+ - Group Policy Management
+
+ ## Tools Used 
+- Windows Server
+- Active Directory Domain Services (AD DS) 
+- Group Policy Management Console (GPMC) 
+
+## Screenshots 
+All screenshots are available in the /screenshots folder.
